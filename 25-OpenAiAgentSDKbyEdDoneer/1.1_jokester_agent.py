@@ -93,7 +93,7 @@ async def run_agent():
 
         result = await Runner.run(
             agent,
-            "Tell me a joke about Autonomous AI Agents.",
+            "Tell me a joke about Autonomous AI Agents considering current year",
             session=session
         )
 

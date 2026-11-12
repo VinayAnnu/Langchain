@@ -43,3 +43,4 @@ lamini
 deepagents
 tavily-python
 openai-agents
+graphviz
