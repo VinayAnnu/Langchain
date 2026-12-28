@@ -44,3 +44,6 @@ deepagents
 tavily-python
 openai-agents
 graphviz
+langgraph-checkpoint-sqlite
+python-pptx
+langchain[mcp]

@@ -1,0 +1,916 @@
+- table [ref=e3]:
+  - rowgroup [ref=e4]:
+    - row [ref=e5]:
+      - cell [ref=e6]:
+        - table [ref=e7]:
+          - rowgroup [ref=e8]:
+            - row [ref=e9]:
+              - cell [ref=e10]:
+                - link [ref=e11] [cursor=pointer]:
+                  - /url: https://news.ycombinator.com
+              - cell [ref=e13]:
+                - generic [ref=e14]:
+                  - link "Hacker News" [ref=e16] [cursor=pointer]:
+                    - /url: news
+                  - link "new" [ref=e17] [cursor=pointer]:
+                    - /url: newest
+                  - text: "|"
+                  - link "past" [ref=e18] [cursor=pointer]:
+                    - /url: front
+                  - text: "|"
+                  - link "comments" [ref=e19] [cursor=pointer]:
+                    - /url: newcomments
+                  - text: "|"
+                  - link "ask" [ref=e20] [cursor=pointer]:
+                    - /url: ask
+                  - text: "|"
+                  - link "show" [ref=e21] [cursor=pointer]:
+                    - /url: show
+                  - text: "|"
+                  - link "jobs" [ref=e22] [cursor=pointer]:
+                    - /url: jobs
+                  - text: "|"
+                  - link "submit" [ref=e23] [cursor=pointer]:
+                    - /url: submit
+              - cell [ref=e24]:
+                - link "login" [ref=e26] [cursor=pointer]:
+                  - /url: login?goto=news
+    - row [ref=e27]
+    - row [ref=e28]:
+      - cell [ref=e29]:
+        - table [ref=e30]:
+          - rowgroup [ref=e31]:
+            - row [ref=e32]:
+              - cell "1." [ref=e33]
+              - cell [ref=e34]:
+                - link "upvote" [ref=e36] [cursor=pointer]:
+                  - /url: vote?id=50836021&how=up&goto=news
+              - cell [ref=e38]:
+                - generic [ref=e39]:
+                  - link "Cloudflare's forced withdrawal of 1.1.1.1 from Belgium" [ref=e40] [cursor=pointer]:
+                    - /url: https://blog.cloudflare.com/1111-withdrawal-from-belgium/
+                  - generic [ref=e41]:
+                    - text: (
+                    - link "cloudflare.com" [ref=e42] [cursor=pointer]:
+                      - /url: from?site=cloudflare.com
+                    - text: )
+            - row [ref=e43]:
+              - cell [ref=e44]
+              - cell [ref=e45]:
+                - generic [ref=e46]:
+                  - text: 169 points by
+                  - link "janee" [ref=e47] [cursor=pointer]:
+                    - /url: user?id=janee
+                  - generic "2026-12-10T10:10:33" [ref=e48]:
+                    - link "1 hour ago" [ref=e49] [cursor=pointer]:
+                      - /url: item?id=50836021
+                  - text: "|"
+                  - link "87 comments" [ref=e50] [cursor=pointer]:
+                    - /url: item?id=50836021
+            - row [ref=e51]
+            - row [ref=e52]:
+              - cell "2." [ref=e53]
+              - cell [ref=e54]:
+                - link "upvote" [ref=e56] [cursor=pointer]:
+                  - /url: vote?id=50833569&how=up&goto=news
+              - cell [ref=e58]:
+                - generic [ref=e59]:
+                  - link "Run iOS 27 as an App on Android" [ref=e60] [cursor=pointer]:
+                    - /url: https://github.com/tiann/iDroid
+                  - generic [ref=e61]:
+                    - text: (
+                    - link "github.com/tiann" [ref=e62] [cursor=pointer]:
+                      - /url: from?site=github.com/tiann
+                    - text: )
+            - row [ref=e63]:
+              - cell [ref=e64]
+              - cell [ref=e65]:
+                - generic [ref=e66]:
+                  - text: 310 points by
+                  - link "jeswin" [ref=e67] [cursor=pointer]:
+                    - /url: user?id=jeswin
+                  - generic "2026-12-10T04:39:10" [ref=e68]:
+                    - link "6 hours ago" [ref=e69] [cursor=pointer]:
+                      - /url: item?id=50833569
+                  - text: "|"
+                  - link "115 comments" [ref=e70] [cursor=pointer]:
+                    - /url: item?id=50833569
+            - row [ref=e71]
+            - row [ref=e72]:
+              - cell "3." [ref=e73]
+              - cell [ref=e74]:
+                - link "upvote" [ref=e76] [cursor=pointer]:
+                  - /url: vote?id=50835942&how=up&goto=news
+              - cell [ref=e78]:
+                - generic [ref=e79]:
+                  - link "Apple tests locking iPhone apps over missed device payments" [ref=e80] [cursor=pointer]:
+                    - /url: https://geekspin.co/apple-tests-locking-iphone-apps-over-missed-device-payments/
+                  - generic [ref=e81]:
+                    - text: (
+                    - link "geekspin.co" [ref=e82] [cursor=pointer]:
+                      - /url: from?site=geekspin.co
+                    - text: )
+            - row [ref=e83]:
+              - cell [ref=e84]
+              - cell [ref=e85]:
+                - generic [ref=e86]:
+                  - text: 26 points by
+                  - link "walterbell" [ref=e87] [cursor=pointer]:
+                    - /url: user?id=walterbell
+                  - generic "2026-12-10T10:00:28" [ref=e88]:
+                    - link "1 hour ago" [ref=e89] [cursor=pointer]:
+                      - /url: item?id=50835942
+                  - text: "|"
+                  - link "21 comments" [ref=e90] [cursor=pointer]:
+                    - /url: item?id=50835942
+            - row [ref=e91]
+            - row [ref=e92]:
+              - cell "4." [ref=e93]
+              - cell [ref=e94]:
+                - link "upvote" [ref=e96] [cursor=pointer]:
+                  - /url: vote?id=50826306&how=up&goto=news
+              - cell [ref=e98]:
+                - generic [ref=e99]:
+                  - link "The internet needs new locks. Don't let NSA pick them" [ref=e100] [cursor=pointer]:
+                    - /url: https://soghoian.net/blog/internet-needs-new-locks/
+                  - generic [ref=e101]:
+                    - text: (
+                    - link "soghoian.net" [ref=e102] [cursor=pointer]:
+                      - /url: from?site=soghoian.net
+                    - text: )
+            - row [ref=e103]:
+              - cell [ref=e104]
+              - cell [ref=e105]:
+                - generic [ref=e106]:
+                  - text: 1115 points by
+                  - link "charlieok" [ref=e107] [cursor=pointer]:
+                    - /url: user?id=charlieok
+                  - generic "2026-12-09T18:16:47" [ref=e108]:
+                    - link "16 hours ago" [ref=e109] [cursor=pointer]:
+                      - /url: item?id=50826306
+                  - text: "|"
+                  - link "430 comments" [ref=e110] [cursor=pointer]:
+                    - /url: item?id=50826306
+            - row [ref=e111]
+            - row [ref=e112]:
+              - cell "5." [ref=e113]
+              - cell [ref=e114]:
+                - link "upvote" [ref=e116] [cursor=pointer]:
+                  - /url: vote?id=50817238&how=up&goto=news
+              - cell [ref=e118]:
+                - generic [ref=e119]:
+                  - link "Vevo Is Ending Operations, but the Music Videos Will Remain" [ref=e120] [cursor=pointer]:
+                    - /url: https://www.rollingstone.com/music/music-news/vevo-ending-operations-music-videos-1235672327/
+                  - generic [ref=e121]:
+                    - text: (
+                    - link "rollingstone.com" [ref=e122] [cursor=pointer]:
+                      - /url: from?site=rollingstone.com
+                    - text: )
+            - row [ref=e123]:
+              - cell [ref=e124]
+              - cell [ref=e125]:
+                - generic [ref=e126]:
+                  - text: 96 points by
+                  - link "toomuchtodo" [ref=e127] [cursor=pointer]:
+                    - /url: user?id=toomuchtodo
+                  - generic "2026-12-09T01:34:33" [ref=e128]:
+                    - link "5 hours ago" [ref=e129] [cursor=pointer]:
+                      - /url: item?id=50817238
+                  - text: "|"
+                  - link "52 comments" [ref=e130] [cursor=pointer]:
+                    - /url: item?id=50817238
+            - row [ref=e131]
+            - row [ref=e132]:
+              - cell "6." [ref=e133]
+              - cell [ref=e134]:
+                - link "upvote" [ref=e136] [cursor=pointer]:
+                  - /url: vote?id=50832741&how=up&goto=news
+              - cell [ref=e138]:
+                - generic [ref=e139]:
+                  - 'link "Meta''s Universal Brain Model: one encoder for five brain devices, 113k hours" [ref=e140] [cursor=pointer]':
+                    - /url: https://github.com/facebookresearch/universal-brain
+                  - generic [ref=e141]:
+                    - text: (
+                    - link "github.com/facebookresearch" [ref=e142] [cursor=pointer]:
+                      - /url: from?site=github.com/facebookresearch
+                    - text: )
+            - row [ref=e143]:
+              - cell [ref=e144]
+              - cell [ref=e145]:
+                - generic [ref=e146]:
+                  - text: 240 points by
+                  - link "wondersky" [ref=e147] [cursor=pointer]:
+                    - /url: user?id=wondersky
+                  - generic "2026-12-10T02:39:35" [ref=e148]:
+                    - link "8 hours ago" [ref=e149] [cursor=pointer]:
+                      - /url: item?id=50832741
+                  - text: "|"
+                  - link "136 comments" [ref=e150] [cursor=pointer]:
+                    - /url: item?id=50832741
+            - row [ref=e151]
+            - row [ref=e152]:
+              - cell "7." [ref=e153]
+              - cell [ref=e154]:
+                - link "upvote" [ref=e156] [cursor=pointer]:
+                  - /url: vote?id=50835309&how=up&goto=news
+              - cell [ref=e158]:
+                - generic [ref=e159]:
+                  - link "Unbricking six Google WiFi pucks for $7, by rubberducking Claude past every wall" [ref=e160] [cursor=pointer]:
+                    - /url: https://ollyconn.com/2026/05/27/unbricking-six-google-wifi-pucks/
+                  - generic [ref=e161]:
+                    - text: (
+                    - link "ollyconn.com" [ref=e162] [cursor=pointer]:
+                      - /url: from?site=ollyconn.com
+                    - text: )
+            - row [ref=e163]:
+              - cell [ref=e164]
+              - cell [ref=e165]:
+                - generic [ref=e166]:
+                  - text: 26 points by
+                  - link "romania1" [ref=e167] [cursor=pointer]:
+                    - /url: user?id=romania1
+                  - generic "2026-12-10T08:34:00" [ref=e168]:
+                    - link "2 hours ago" [ref=e169] [cursor=pointer]:
+                      - /url: item?id=50835309
+                  - text: "|"
+                  - link "7 comments" [ref=e170] [cursor=pointer]:
+                    - /url: item?id=50835309
+            - row [ref=e171]
+            - row [ref=e172]:
+              - cell "8." [ref=e173]
+              - cell [ref=e174]:
+                - link "upvote" [ref=e176] [cursor=pointer]:
+                  - /url: vote?id=50807851&how=up&goto=news
+              - cell [ref=e178]:
+                - generic [ref=e179]:
+                  - 'link "Surviving the RAMpocalypse: swap, zram and zswap on Linux" [ref=e180] [cursor=pointer]':
+                    - /url: https://blog.bosscher.ch/posts/linux_memory_hierarchy/
+                  - generic [ref=e181]:
+                    - text: (
+                    - link "bosscher.ch" [ref=e182] [cursor=pointer]:
+                      - /url: from?site=bosscher.ch
+                    - text: )
+            - row [ref=e183]:
+              - cell [ref=e184]
+              - cell [ref=e185]:
+                - generic [ref=e186]:
+                  - text: 187 points by
+                  - link "LaurensBER" [ref=e187] [cursor=pointer]:
+                    - /url: user?id=LaurensBER
+                  - generic "2026-12-08T13:18:55" [ref=e188]:
+                    - link "8 hours ago" [ref=e189] [cursor=pointer]:
+                      - /url: item?id=50807851
+                  - text: "|"
+                  - link "55 comments" [ref=e190] [cursor=pointer]:
+                    - /url: item?id=50807851
+            - row [ref=e191]
+            - row [ref=e192]:
+              - cell "9." [ref=e193]
+              - cell [ref=e194]:
+                - link "upvote" [ref=e196] [cursor=pointer]:
+                  - /url: vote?id=50835779&how=up&goto=news
+              - cell [ref=e198]:
+                - generic [ref=e199]:
+                  - link "Stolen ebike recovery, the FLIT way" [ref=e200] [cursor=pointer]:
+                    - /url: https://flit.bike/stolen-ebike-recovery-the-flit-way/
+                  - generic [ref=e201]:
+                    - text: (
+                    - link "flit.bike" [ref=e202] [cursor=pointer]:
+                      - /url: from?site=flit.bike
+                    - text: )
+            - row [ref=e203]:
+              - cell [ref=e204]
+              - cell [ref=e205]:
+                - generic [ref=e206]:
+                  - text: 25 points by
+                  - link "mark_undoio" [ref=e207] [cursor=pointer]:
+                    - /url: user?id=mark_undoio
+                  - generic "2026-12-10T09:37:38" [ref=e208]:
+                    - link "1 hour ago" [ref=e209] [cursor=pointer]:
+                      - /url: item?id=50835779
+                  - text: "|"
+                  - link "20 comments" [ref=e210] [cursor=pointer]:
+                    - /url: item?id=50835779
+            - row [ref=e211]
+            - row [ref=e212]:
+              - cell "10." [ref=e213]
+              - cell [ref=e214]:
+                - link "upvote" [ref=e216] [cursor=pointer]:
+                  - /url: vote?id=50831882&how=up&goto=news
+              - cell [ref=e218]:
+                - generic [ref=e219]:
+                  - link "Fortinet confirms FortiManager auth bypass exploited in the wild (CVSS 9.6)" [ref=e220] [cursor=pointer]:
+                    - /url: https://www.fortiguard.com/psirt/FG-IR-26-290
+                  - generic [ref=e221]:
+                    - text: (
+                    - link "fortiguard.com" [ref=e222] [cursor=pointer]:
+                      - /url: from?site=fortiguard.com
+                    - text: )
+            - row [ref=e223]:
+              - cell [ref=e224]
+              - cell [ref=e225]:
+                - generic [ref=e226]:
+                  - text: 185 points by
+                  - link "wondersky" [ref=e227] [cursor=pointer]:
+                    - /url: user?id=wondersky
+                  - generic "2026-12-10T01:10:32" [ref=e228]:
+                    - link "10 hours ago" [ref=e229] [cursor=pointer]:
+                      - /url: item?id=50831882
+                  - text: "|"
+                  - link "39 comments" [ref=e230] [cursor=pointer]:
+                    - /url: item?id=50831882
+            - row [ref=e231]
+            - row [ref=e232]:
+              - cell "11." [ref=e233]
+              - cell [ref=e234]:
+                - link "upvote" [ref=e236] [cursor=pointer]:
+                  - /url: vote?id=50829167&how=up&goto=news
+              - cell [ref=e238]:
+                - generic [ref=e239]:
+                  - link "Olo – A whole desktop for Linux, in the spirit of BeOS" [ref=e240] [cursor=pointer]:
+                    - /url: https://olo-desktop.com/
+                  - generic [ref=e241]:
+                    - text: (
+                    - link "olo-desktop.com" [ref=e242] [cursor=pointer]:
+                      - /url: from?site=olo-desktop.com
+                    - text: )
+            - row [ref=e243]:
+              - cell [ref=e244]
+              - cell [ref=e245]:
+                - generic [ref=e246]:
+                  - text: 455 points by
+                  - link "akka47" [ref=e247] [cursor=pointer]:
+                    - /url: user?id=akka47
+                  - generic "2026-12-09T21:29:44" [ref=e248]:
+                    - link "13 hours ago" [ref=e249] [cursor=pointer]:
+                      - /url: item?id=50829167
+                  - text: "|"
+                  - link "225 comments" [ref=e250] [cursor=pointer]:
+                    - /url: item?id=50829167
+            - row [ref=e251]
+            - row [ref=e252]:
+              - cell "12." [ref=e253]
+              - cell [ref=e254]:
+                - link "upvote" [ref=e256] [cursor=pointer]:
+                  - /url: vote?id=50804005&how=up&goto=news
+              - cell [ref=e258]:
+                - generic [ref=e259]:
+                  - link "Toaster – Turns whatever’s playing into live Strudel code" [ref=e260] [cursor=pointer]:
+                    - /url: https://toaster.locust.lol
+                  - generic [ref=e261]:
+                    - text: (
+                    - link "locust.lol" [ref=e262] [cursor=pointer]:
+                      - /url: from?site=locust.lol
+                    - text: )
+            - row [ref=e263]:
+              - cell [ref=e264]
+              - cell [ref=e265]:
+                - generic [ref=e266]:
+                  - text: 98 points by
+                  - link "Aryon111" [ref=e267] [cursor=pointer]:
+                    - /url: user?id=Aryon111
+                  - generic "2026-12-08T03:48:29" [ref=e268]:
+                    - link "7 hours ago" [ref=e269] [cursor=pointer]:
+                      - /url: item?id=50804005
+                  - text: "|"
+                  - link "17 comments" [ref=e270] [cursor=pointer]:
+                    - /url: item?id=50804005
+            - row [ref=e271]
+            - row [ref=e272]:
+              - cell "13." [ref=e273]
+              - cell [ref=e274]:
+                - link "upvote" [ref=e276] [cursor=pointer]:
+                  - /url: vote?id=50793339&how=up&goto=news
+              - cell [ref=e278]:
+                - generic [ref=e279]:
+                  - link "Learning differential equations from noisy time series on CPU in O(1) memory" [ref=e280] [cursor=pointer]:
+                    - /url: https://causisresearch.com/notes/odes-in-constant-memory/
+                  - generic [ref=e281]:
+                    - text: (
+                    - link "causisresearch.com" [ref=e282] [cursor=pointer]:
+                      - /url: from?site=causisresearch.com
+                    - text: )
+            - row [ref=e283]:
+              - cell [ref=e284]
+              - cell [ref=e285]:
+                - generic [ref=e286]:
+                  - text: 27 points by
+                  - link "notinvariant" [ref=e287] [cursor=pointer]:
+                    - /url: user?id=notinvariant
+                  - generic "2026-12-07T10:05:13" [ref=e288]:
+                    - link "3 hours ago" [ref=e289] [cursor=pointer]:
+                      - /url: item?id=50793339
+                  - text: "|"
+                  - link "1 comment" [ref=e290] [cursor=pointer]:
+                    - /url: item?id=50793339
+            - row [ref=e291]
+            - row [ref=e292]:
+              - cell "14." [ref=e293]
+              - cell [ref=e294]:
+                - link "upvote" [ref=e296] [cursor=pointer]:
+                  - /url: vote?id=50834275&how=up&goto=news
+              - cell [ref=e298]:
+                - generic [ref=e299]:
+                  - 'link "Simplefold2: Efficient Biomolecular Co-Folding with Transformers" [ref=e300] [cursor=pointer]':
+                    - /url: https://github.com/apple-aiml-research/ml-simplefold
+                  - generic [ref=e301]:
+                    - text: (
+                    - link "github.com/apple-aiml-research" [ref=e302] [cursor=pointer]:
+                      - /url: from?site=github.com/apple-aiml-research
+                    - text: )
+            - row [ref=e303]:
+              - cell [ref=e304]
+              - cell [ref=e305]:
+                - generic [ref=e306]:
+                  - text: 33 points by
+                  - link "ai2l" [ref=e307] [cursor=pointer]:
+                    - /url: user?id=ai2l
+                  - generic "2026-12-10T06:20:01" [ref=e308]:
+                    - link "4 hours ago" [ref=e309] [cursor=pointer]:
+                      - /url: item?id=50834275
+                  - text: "|"
+                  - link "discuss" [ref=e310] [cursor=pointer]:
+                    - /url: item?id=50834275
+            - row [ref=e311]
+            - row [ref=e312]:
+              - cell "15." [ref=e313]
+              - cell [ref=e314]:
+                - link "upvote" [ref=e316] [cursor=pointer]:
+                  - /url: vote?id=50835970&how=up&goto=news
+              - cell [ref=e318]:
+                - generic [ref=e319]:
+                  - link "Why Postgres synchronous replication doesn't have to cost 3x" [ref=e320] [cursor=pointer]:
+                    - /url: https://clickhouse.com/blog/why-postgres-synchronous-replication-doesnt-have-to-cost-3x
+                  - generic [ref=e321]:
+                    - text: (
+                    - link "clickhouse.com" [ref=e322] [cursor=pointer]:
+                      - /url: from?site=clickhouse.com
+                    - text: )
+            - row [ref=e323]:
+              - cell [ref=e324]
+              - cell [ref=e325]:
+                - generic [ref=e326]:
+                  - text: 8 points by
+                  - link "tee-es-gee" [ref=e327] [cursor=pointer]:
+                    - /url: user?id=tee-es-gee
+                  - generic "2026-12-10T10:04:07" [ref=e328]:
+                    - link "1 hour ago" [ref=e329] [cursor=pointer]:
+                      - /url: item?id=50835970
+                  - text: "|"
+                  - link "1 comment" [ref=e330] [cursor=pointer]:
+                    - /url: item?id=50835970
+            - row [ref=e331]
+            - row [ref=e332]:
+              - cell "16." [ref=e333]
+              - cell [ref=e334]:
+                - link "upvote" [ref=e336] [cursor=pointer]:
+                  - /url: vote?id=50828804&how=up&goto=news
+              - cell [ref=e338]:
+                - generic [ref=e339]:
+                  - link ".NET Framework flaw lets unauthenticated attackers run code" [ref=e340] [cursor=pointer]:
+                    - /url: https://radar.cloudflare.com/zero-wire/dotnet-framework-aspnet-iis-rce
+                  - generic [ref=e341]:
+                    - text: (
+                    - link "cloudflare.com" [ref=e342] [cursor=pointer]:
+                      - /url: from?site=cloudflare.com
+                    - text: )
+            - row [ref=e343]:
+              - cell [ref=e344]
+              - cell [ref=e345]:
+                - generic [ref=e346]:
+                  - text: 252 points by
+                  - link "testemailfordg2" [ref=e347] [cursor=pointer]:
+                    - /url: user?id=testemailfordg2
+                  - generic "2026-12-09T21:03:04" [ref=e348]:
+                    - link "14 hours ago" [ref=e349] [cursor=pointer]:
+                      - /url: item?id=50828804
+                  - text: "|"
+                  - link "100 comments" [ref=e350] [cursor=pointer]:
+                    - /url: item?id=50828804
+            - row [ref=e351]
+            - row [ref=e352]:
+              - cell "17." [ref=e353]
+              - cell [ref=e354]:
+                - link "upvote" [ref=e356] [cursor=pointer]:
+                  - /url: vote?id=50831338&how=up&goto=news
+              - cell [ref=e358]:
+                - generic [ref=e359]:
+                  - 'link "Cisco Secure Email Gateway: unauthenticated root RCE under active exploitation" [ref=e360] [cursor=pointer]':
+                    - /url: https://sec.cloudapps.cisco.com/security/center/content/CiscoSecurityAdvisory/cisco-sa-esa-code-inj-8zUTerfW
+                  - generic [ref=e361]:
+                    - text: (
+                    - link "cisco.com" [ref=e362] [cursor=pointer]:
+                      - /url: from?site=cisco.com
+                    - text: )
+            - row [ref=e363]:
+              - cell [ref=e364]
+              - cell [ref=e365]:
+                - generic [ref=e366]:
+                  - text: 183 points by
+                  - link "wondersky" [ref=e367] [cursor=pointer]:
+                    - /url: user?id=wondersky
+                  - generic "2026-12-10T00:10:33" [ref=e368]:
+                    - link "11 hours ago" [ref=e369] [cursor=pointer]:
+                      - /url: item?id=50831338
+                  - text: "|"
+                  - link "77 comments" [ref=e370] [cursor=pointer]:
+                    - /url: item?id=50831338
+            - row [ref=e371]
+            - row [ref=e372]:
+              - cell "18." [ref=e373]
+              - cell [ref=e374]:
+                - link "upvote" [ref=e376] [cursor=pointer]:
+                  - /url: vote?id=50823377&how=up&goto=news
+              - cell [ref=e378]:
+                - generic [ref=e379]:
+                  - link "Theta – A foundation model trained on neural network weights directly" [ref=e380] [cursor=pointer]:
+                    - /url: https://weightspacelabs.ai/theta/
+                  - generic [ref=e381]:
+                    - text: (
+                    - link "weightspacelabs.ai" [ref=e382] [cursor=pointer]:
+                      - /url: from?site=weightspacelabs.ai
+                    - text: )
+            - row [ref=e383]:
+              - cell [ref=e384]
+              - cell [ref=e385]:
+                - generic [ref=e386]:
+                  - text: 556 points by
+                  - link "goatley" [ref=e387] [cursor=pointer]:
+                    - /url: user?id=goatley
+                  - generic "2026-12-09T14:59:58" [ref=e388]:
+                    - link "20 hours ago" [ref=e389] [cursor=pointer]:
+                      - /url: item?id=50823377
+                  - text: "|"
+                  - link "180 comments" [ref=e390] [cursor=pointer]:
+                    - /url: item?id=50823377
+            - row [ref=e391]
+            - row [ref=e392]:
+              - cell "19." [ref=e393]
+              - cell [ref=e394]:
+                - link "upvote" [ref=e396] [cursor=pointer]:
+                  - /url: vote?id=50799357&how=up&goto=news
+              - cell [ref=e398]:
+                - generic [ref=e399]:
+                  - link "A better description of LSM trees" [ref=e400] [cursor=pointer]:
+                    - /url: https://www.scattered-thoughts.net/writing/a-better-description-of-lsm-trees/
+                  - generic [ref=e401]:
+                    - text: (
+                    - link "scattered-thoughts.net" [ref=e402] [cursor=pointer]:
+                      - /url: from?site=scattered-thoughts.net
+                    - text: )
+            - row [ref=e403]:
+              - cell [ref=e404]
+              - cell [ref=e405]:
+                - generic [ref=e406]:
+                  - text: 29 points by
+                  - link "aray07" [ref=e407] [cursor=pointer]:
+                    - /url: user?id=aray07
+                  - generic "2026-12-07T19:28:19" [ref=e408]:
+                    - link "4 hours ago" [ref=e409] [cursor=pointer]:
+                      - /url: item?id=50799357
+                  - text: "|"
+                  - link "2 comments" [ref=e410] [cursor=pointer]:
+                    - /url: item?id=50799357
+            - row [ref=e411]
+            - row [ref=e412]:
+              - cell "20." [ref=e413]
+              - cell [ref=e414]:
+                - link "upvote" [ref=e416] [cursor=pointer]:
+                  - /url: vote?id=50817298&how=up&goto=news
+              - cell [ref=e418]:
+                - generic [ref=e419]:
+                  - link "Oranges (2002)" [ref=e420] [cursor=pointer]:
+                    - /url: https://zefrank.com/oranges/
+                  - generic [ref=e421]:
+                    - text: (
+                    - link "zefrank.com" [ref=e422] [cursor=pointer]:
+                      - /url: from?site=zefrank.com
+                    - text: )
+            - row [ref=e423]:
+              - cell [ref=e424]
+              - cell [ref=e425]:
+                - generic [ref=e426]:
+                  - text: 4 points by
+                  - link "colinprince" [ref=e427] [cursor=pointer]:
+                    - /url: user?id=colinprince
+                  - generic "2026-12-09T01:41:49" [ref=e428]:
+                    - link "1 hour ago" [ref=e429] [cursor=pointer]:
+                      - /url: item?id=50817298
+                  - text: "|"
+                  - link "1 comment" [ref=e430] [cursor=pointer]:
+                    - /url: item?id=50817298
+            - row [ref=e431]
+            - row [ref=e432]:
+              - cell "21." [ref=e433]
+              - cell [ref=e434]:
+                - link "upvote" [ref=e436] [cursor=pointer]:
+                  - /url: vote?id=50828982&how=up&goto=news
+              - cell [ref=e438]:
+                - generic [ref=e439]:
+                  - link "After Oakland installed classroom air purifiers, kids missed less school" [ref=e440] [cursor=pointer]:
+                    - /url: https://oaklandside.org/2026/12/04/after-oakland-installed-classroom-air-purifiers-kids-missed-less-school/
+                  - generic [ref=e441]:
+                    - text: (
+                    - link "oaklandside.org" [ref=e442] [cursor=pointer]:
+                      - /url: from?site=oaklandside.org
+                    - text: )
+            - row [ref=e443]:
+              - cell [ref=e444]
+              - cell [ref=e445]:
+                - generic [ref=e446]:
+                  - text: 618 points by
+                  - link "ceejayoz" [ref=e447] [cursor=pointer]:
+                    - /url: user?id=ceejayoz
+                  - generic "2026-12-09T21:16:45" [ref=e448]:
+                    - link "13 hours ago" [ref=e449] [cursor=pointer]:
+                      - /url: item?id=50828982
+                  - text: "|"
+                  - link "296 comments" [ref=e450] [cursor=pointer]:
+                    - /url: item?id=50828982
+            - row [ref=e451]
+            - row [ref=e452]:
+              - cell "22." [ref=e453]
+              - cell [ref=e454]:
+                - link "upvote" [ref=e456] [cursor=pointer]:
+                  - /url: vote?id=50833479&how=up&goto=news
+              - cell [ref=e458]:
+                - generic [ref=e459]:
+                  - link "A bill to provide for federal oversight of frontier AI [pdf]" [ref=e460] [cursor=pointer]:
+                    - /url: https://sarajacobs.house.gov/imo/media/doc/safe_ai_act.pdf
+                  - generic [ref=e461]:
+                    - text: (
+                    - link "house.gov" [ref=e462] [cursor=pointer]:
+                      - /url: from?site=house.gov
+                    - text: )
+            - row [ref=e463]:
+              - cell [ref=e464]
+              - cell [ref=e465]:
+                - generic [ref=e466]:
+                  - text: 350 points by
+                  - link "freakynit" [ref=e467] [cursor=pointer]:
+                    - /url: user?id=freakynit
+                  - generic "2026-12-10T04:24:35" [ref=e468]:
+                    - link "6 hours ago" [ref=e469] [cursor=pointer]:
+                      - /url: item?id=50833479
+                  - text: "|"
+                  - link "249 comments" [ref=e470] [cursor=pointer]:
+                    - /url: item?id=50833479
+            - row [ref=e471]
+            - row [ref=e472]:
+              - cell "23." [ref=e473]
+              - cell [ref=e474]:
+                - link "upvote" [ref=e476] [cursor=pointer]:
+                  - /url: vote?id=50827147&how=up&goto=news
+              - cell [ref=e478]:
+                - generic [ref=e479]:
+                  - link "GPUI Has Its Own Repository" [ref=e480] [cursor=pointer]:
+                    - /url: https://zed.dev/blog/gpui-own-repository
+                  - generic [ref=e481]:
+                    - text: (
+                    - link "zed.dev" [ref=e482] [cursor=pointer]:
+                      - /url: from?site=zed.dev
+                    - text: )
+            - row [ref=e483]:
+              - cell [ref=e484]
+              - cell [ref=e485]:
+                - generic [ref=e486]:
+                  - text: 253 points by
+                  - link "vquemener" [ref=e487] [cursor=pointer]:
+                    - /url: user?id=vquemener
+                  - generic "2026-12-09T19:05:35" [ref=e488]:
+                    - link "16 hours ago" [ref=e489] [cursor=pointer]:
+                      - /url: item?id=50827147
+                  - text: "|"
+                  - link "80 comments" [ref=e490] [cursor=pointer]:
+                    - /url: item?id=50827147
+            - row [ref=e491]
+            - row [ref=e492]:
+              - cell "24." [ref=e493]
+              - cell [ref=e494]:
+                - link "upvote" [ref=e496] [cursor=pointer]:
+                  - /url: vote?id=50803988&how=up&goto=news
+              - cell [ref=e498]:
+                - generic [ref=e499]:
+                  - link "How the Heck Do Touchscreens Work? (An Interactive Exploration)" [ref=e500] [cursor=pointer]:
+                    - /url: https://perthirtysix.com/how-the-heck-do-touchscreens-work
+                  - generic [ref=e501]:
+                    - text: (
+                    - link "perthirtysix.com" [ref=e502] [cursor=pointer]:
+                      - /url: from?site=perthirtysix.com
+                    - text: )
+            - row [ref=e503]:
+              - cell [ref=e504]
+              - cell [ref=e505]:
+                - generic [ref=e506]:
+                  - text: 56 points by
+                  - link "gmays" [ref=e507] [cursor=pointer]:
+                    - /url: user?id=gmays
+                  - generic "2026-12-08T03:46:14" [ref=e508]:
+                    - link "6 hours ago" [ref=e509] [cursor=pointer]:
+                      - /url: item?id=50803988
+                  - text: "|"
+                  - link "4 comments" [ref=e510] [cursor=pointer]:
+                    - /url: item?id=50803988
+            - row [ref=e511]
+            - row [ref=e512]:
+              - cell "25." [ref=e513]
+              - cell [ref=e514]:
+                - link "upvote" [ref=e516] [cursor=pointer]:
+                  - /url: vote?id=50820868&how=up&goto=news
+              - cell [ref=e518]:
+                - 'link "Ask HN: What are the best resources/examples for writing well?" [ref=e520] [cursor=pointer]':
+                  - /url: item?id=50820868
+            - row [ref=e521]:
+              - cell [ref=e522]
+              - cell [ref=e523]:
+                - generic [ref=e524]:
+                  - text: 375 points by
+                  - link "mobiuscog" [ref=e525] [cursor=pointer]:
+                    - /url: user?id=mobiuscog
+                  - generic "2026-12-09T10:29:58" [ref=e526]:
+                    - link "1 day ago" [ref=e527] [cursor=pointer]:
+                      - /url: item?id=50820868
+                  - text: "|"
+                  - link "231 comments" [ref=e528] [cursor=pointer]:
+                    - /url: item?id=50820868
+            - row [ref=e529]
+            - row [ref=e530]:
+              - cell "26." [ref=e531]
+              - cell [ref=e532]:
+                - link "upvote" [ref=e534] [cursor=pointer]:
+                  - /url: vote?id=50831582&how=up&goto=news
+              - cell [ref=e536]:
+                - generic [ref=e537]:
+                  - link "Oil Wells Hidden in Plain Sight in L.A" [ref=e538] [cursor=pointer]:
+                    - /url: https://lamag.com/technology/hidden-oil-wells/
+                  - generic [ref=e539]:
+                    - text: (
+                    - link "lamag.com" [ref=e540] [cursor=pointer]:
+                      - /url: from?site=lamag.com
+                    - text: )
+            - row [ref=e541]:
+              - cell [ref=e542]
+              - cell [ref=e543]:
+                - generic [ref=e544]:
+                  - text: 83 points by
+                  - link "nixass" [ref=e545] [cursor=pointer]:
+                    - /url: user?id=nixass
+                  - generic "2026-12-10T00:34:37" [ref=e546]:
+                    - link "10 hours ago" [ref=e547] [cursor=pointer]:
+                      - /url: item?id=50831582
+                  - text: "|"
+                  - link "36 comments" [ref=e548] [cursor=pointer]:
+                    - /url: item?id=50831582
+            - row [ref=e549]
+            - row [ref=e550]:
+              - cell "27." [ref=e551]
+              - cell [ref=e552]:
+                - link "upvote" [ref=e554] [cursor=pointer]:
+                  - /url: vote?id=50826766&how=up&goto=news
+              - cell [ref=e556]:
+                - generic [ref=e557]:
+                  - link "Dario Amodei approved torrenting 5M books from LibGen, lawsuit filings say" [ref=e558] [cursor=pointer]:
+                    - /url: https://twitter.com/i/trending/2130681329087906197
+                  - generic [ref=e559]:
+                    - text: (
+                    - link "twitter.com/i" [ref=e560] [cursor=pointer]:
+                      - /url: from?site=twitter.com/i
+                    - text: )
+            - row [ref=e561]:
+              - cell [ref=e562]
+              - cell [ref=e563]:
+                - generic [ref=e564]:
+                  - text: 1002 points by
+                  - link "bigwheels" [ref=e565] [cursor=pointer]:
+                    - /url: user?id=bigwheels
+                  - generic "2026-12-09T18:43:50" [ref=e566]:
+                    - link "16 hours ago" [ref=e567] [cursor=pointer]:
+                      - /url: item?id=50826766
+                  - text: "|"
+                  - link "546 comments" [ref=e568] [cursor=pointer]:
+                    - /url: item?id=50826766
+            - row [ref=e569]
+            - row [ref=e570]:
+              - cell "28." [ref=e571]
+              - cell [ref=e572]:
+                - link "upvote" [ref=e574] [cursor=pointer]:
+                  - /url: vote?id=50808547&how=up&goto=news
+              - cell [ref=e576]:
+                - generic [ref=e577]:
+                  - link "Early Humans May Have Kept Souvenirs to Help Remember Their Lives" [ref=e578] [cursor=pointer]:
+                    - /url: https://www.sci.news/archaeology/paleolithic-souvenirs-15229.html
+                  - generic [ref=e579]:
+                    - text: (
+                    - link "sci.news" [ref=e580] [cursor=pointer]:
+                      - /url: from?site=sci.news
+                    - text: )
+            - row [ref=e581]:
+              - cell [ref=e582]
+              - cell [ref=e583]:
+                - generic [ref=e584]:
+                  - text: 67 points by
+                  - link "bookofjoe" [ref=e585] [cursor=pointer]:
+                    - /url: user?id=bookofjoe
+                  - generic "2026-12-08T14:10:47" [ref=e586]:
+                    - link "10 hours ago" [ref=e587] [cursor=pointer]:
+                      - /url: item?id=50808547
+                  - text: "|"
+                  - link "31 comments" [ref=e588] [cursor=pointer]:
+                    - /url: item?id=50808547
+            - row [ref=e589]
+            - row [ref=e590]:
+              - cell "29." [ref=e591]
+              - cell [ref=e592]:
+                - link "upvote" [ref=e594] [cursor=pointer]:
+                  - /url: vote?id=50833907&how=up&goto=news
+              - cell [ref=e596]:
+                - generic [ref=e597]:
+                  - 'link "Show HN: Ultra-wideband pt. 1 – how it works" [ref=e598] [cursor=pointer]':
+                    - /url: https://awill.co/uwb-pt1
+                  - generic [ref=e599]:
+                    - text: (
+                    - link "awill.co" [ref=e600] [cursor=pointer]:
+                      - /url: from?site=awill.co
+                    - text: )
+            - row [ref=e601]:
+              - cell [ref=e602]
+              - cell [ref=e603]:
+                - generic [ref=e604]:
+                  - text: 37 points by
+                  - link "aaronw122" [ref=e605] [cursor=pointer]:
+                    - /url: user?id=aaronw122
+                  - generic "2026-12-10T05:26:16" [ref=e606]:
+                    - link "5 hours ago" [ref=e607] [cursor=pointer]:
+                      - /url: item?id=50833907
+                  - text: "|"
+                  - link "15 comments" [ref=e608] [cursor=pointer]:
+                    - /url: item?id=50833907
+            - row [ref=e609]
+            - row [ref=e610]:
+              - cell "30." [ref=e611]
+              - cell [ref=e612]:
+                - link "upvote" [ref=e614] [cursor=pointer]:
+                  - /url: vote?id=50822139&how=up&goto=news
+              - cell [ref=e616]:
+                - generic [ref=e617]:
+                  - link "Looks like the intelligence explosion will happen in 2027 after all" [ref=e618] [cursor=pointer]:
+                    - /url: https://www.lesswrong.com/posts/f9PajMLmBYzmWzyDv/q3-5-timelines-update-looks-like-the-intelligence-explosion
+                  - generic [ref=e619]:
+                    - text: (
+                    - link "lesswrong.com" [ref=e620] [cursor=pointer]:
+                      - /url: from?site=lesswrong.com
+                    - text: )
+            - row [ref=e621]:
+              - cell [ref=e622]
+              - cell [ref=e623]:
+                - generic [ref=e624]:
+                  - text: 216 points by
+                  - link "OccamsMirror" [ref=e625] [cursor=pointer]:
+                    - /url: user?id=OccamsMirror
+                  - generic "2026-12-09T13:08:53" [ref=e626]:
+                    - link "22 hours ago" [ref=e627] [cursor=pointer]:
+                      - /url: item?id=50822139
+                  - text: "|"
+                  - link "328 comments" [ref=e628] [cursor=pointer]:
+                    - /url: item?id=50822139
+            - row [ref=e629]
+            - row [ref=e630]
+            - row [ref=e631]:
+              - cell [ref=e632]
+              - cell [ref=e633]:
+                - link "More" [ref=e634] [cursor=pointer]:
+                  - /url: "?p=2"
+    - row [ref=e635]:
+      - cell [ref=e636]:
+        - table [ref=e637]:
+          - rowgroup [ref=e638]:
+            - row [ref=e639]:
+              - cell [ref=e640]
+        - generic [ref=e641]:
+          - generic [ref=e642]:
+            - link "Guidelines" [ref=e643] [cursor=pointer]:
+              - /url: newsguidelines.html
+            - text: "|"
+            - link "FAQ" [ref=e644] [cursor=pointer]:
+              - /url: newsfaq.html
+            - text: "|"
+            - link "Lists" [ref=e645] [cursor=pointer]:
+              - /url: lists
+            - text: "|"
+            - link "API" [ref=e646] [cursor=pointer]:
+              - /url: https://github.com/HackerNews/API
+            - text: "|"
+            - link "Security" [ref=e647] [cursor=pointer]:
+              - /url: security.html
+            - text: "|"
+            - link "Legal" [ref=e648] [cursor=pointer]:
+              - /url: https://www.ycombinator.com/legal/
+            - text: "|"
+            - link "Apply to YC" [ref=e649] [cursor=pointer]:
+              - /url: https://www.ycombinator.com/apply/
+            - text: "|"
+            - link "Contact" [ref=e650] [cursor=pointer]:
+              - /url: mailto:hn@ycombinator.com
+          - generic [ref=e651]:
+            - text: "Search:"
+            - textbox [ref=e652]
